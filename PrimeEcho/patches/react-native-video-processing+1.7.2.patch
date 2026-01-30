@@ -1,0 +1,23 @@
+diff --git a/node_modules/react-native-video-processing/android/build.gradle b/node_modules/react-native-video-processing/android/build.gradle
+index cefdf52..006aa1e 100644
+--- a/node_modules/react-native-video-processing/android/build.gradle
++++ b/node_modules/react-native-video-processing/android/build.gradle
+@@ -29,7 +29,7 @@ configurations.all {
+ 
+ dependencies {
+   implementation 'com.facebook.react:react-native:+'
+-  implementation 'com.yqritc:android-scalablevideoview:1.0.4'
++  implementation 'com.github.thang2162:Android-ScalableVideoView:v1.1.1'
+   implementation 'com.googlecode.mp4parser:isoparser:1.1.20'
+   implementation 'com.github.wseemann:FFmpegMediaMetadataRetriever:1.0.14'
+   // implementation "com.google.android.gms:play-services-gcm:12.+"
+@@ -38,6 +38,8 @@ dependencies {
+ allprojects {
+   repositories {
+     mavenLocal()
+-    jcenter()
++    mavenCentral()
++    google()
++    maven { url 'https://jitpack.io' }
+   }
+ }
